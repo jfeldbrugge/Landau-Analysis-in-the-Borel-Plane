@@ -46,11 +46,11 @@ Borel Plane</em></h1>
 McLeod</p>
 </header>
 <p>This page accompanies the paper <em>Landau Analysis in the Borel
-Plane</em> [arXiv link to follow]. Its two animations follow the
-simplest Feynman integral with a Stokes phenomenon, the one-loop bubble,
-along a closed path around its threshold: the first in the Borel plane,
-as in Figure 2 of the paper, and the second in terms of the Lefschetz
-thimbles. The page ends with the monodromy matrix of this path.</p>
+Plane</em> [arXiv link to follow]. Its animation follows the simplest
+Feynman integral with a Stokes phenomenon, the one-loop bubble, along a
+closed path around its threshold, in the Borel plane and in terms of the
+Lefschetz thimbles at once, as in Figure 2 of the paper. The page ends
+with the monodromy matrix of this path.</p>
 <hr />
 <h2 id="the-bubble-integral">The bubble integral</h2>
 <p>The one-loop bubble, with external momentum <span
@@ -130,17 +130,26 @@ class="math inline">\(\log V_k - \log V_j = \log F_j - \log F_k\)</span>
 therefore coincide, and so do the Stokes phenomena. We checked the
 reduction numerically against the two-dimensional integral.</p>
 <hr />
-<h2 id="the-bubble-around-its-threshold-in-the-borel-plane">The bubble
-around its threshold in the Borel plane</h2>
-<p><strong>Description:</strong> The left panel shows the closed path in
-the complex <span class="math inline">\(s\)</span> plane, around the
-threshold <span class="math inline">\(s = (m_1+m_2)^2\)</span>, where
-<span class="math inline">\(\Lambda = 0\)</span>. The right panel shows
-the Borel plane, with the singularities <span class="math inline">\(\log
-V_k + 2\pi\mathrm{i}n\)</span> of the Borel transforms, one for every
-sheet <span class="math inline">\(n\)</span>. The critical values of the
-tadpoles stay fixed, and the Laplace integral of each tadpole runs along
-its half-line, the horizontal line to the right of <span
+<h2 id="the-bubble-around-its-threshold">The bubble around its
+threshold</h2>
+<p><strong>Description:</strong> The animation follows the bubble along
+a closed path around its threshold, in three panels on one clock. The
+upper left panel shows the path in the complex <span
+class="math inline">\(s\)</span> plane, a circle of radius <span
+class="math inline">\(0.6\)</span> whose centre lies <span
+class="math inline">\(0.4\)</span> to the right of the threshold <span
+class="math inline">\(s = (m_1+m_2)^2\)</span>, where <span
+class="math inline">\(\Lambda = 0\)</span>. The masses carry small
+opposite phases, <span class="math inline">\(m_1^2 =
+e^{0.18\mathrm{i}}\)</span> and <span class="math inline">\(m_2^2 =
+2.25\,e^{-0.18\mathrm{i}}\)</span>, which separate the two Stokes
+phenomena.</p>
+<p><em>The Borel plane</em> (right). The panel shows the singularities
+<span class="math inline">\(\log V_k + 2\pi\mathrm{i}n\)</span> of the
+Borel transforms, one for every sheet <span
+class="math inline">\(n\)</span>. The critical values of the tadpoles
+stay fixed, and the Laplace integral of each tadpole runs along its
+half-line, the horizontal line to the right of <span
 class="math inline">\(\log V_j\)</span>. Since <span
 class="math inline">\(V_{12}\)</span> has a simple pole at the
 threshold, the column of singularities <span class="math inline">\(\log
@@ -152,43 +161,14 @@ to the tadpoles, to which it is Stokes adjacent. An edge fires, and
 lights up in gold, when it turns horizontal with <span
 class="math inline">\(\log V_{12} + 2\pi\mathrm{i}\)</span> to its
 right: the singularity then crosses the half-line of the tadpole
-(points), first of <span class="math inline">\(x_2\)</span> and then of
-<span class="math inline">\(x_1\)</span>, and the thimble of the tadpole
-jumps, <span class="math inline">\(\mathcal{J}_j \to \mathcal{J}_j +
-q\,K_{j,12}\,\mathcal{J}_{12}\)</span>, with <span
-class="math inline">\(q = e^{2\pi\mathrm{i}\epsilon}\)</span>. The
-thimble <span class="math inline">\(\mathcal{J}_{12}\)</span> itself
-returns as <span class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>,
-since the winding of <span class="math inline">\(V_{12}\)</span>
-multiplies it by <span class="math inline">\(q^{-1}\)</span> and the
-Gaussian prefactor <span class="math inline">\((\det
-Y_{12})^{-1/2}\)</span> changes sign. The discontinuity across the
-threshold therefore localises onto <span
-class="math inline">\(\mathcal{J}_{12}\)</span>, the cut bubble. The
-masses carry small opposite phases, <span class="math inline">\(m_1^2 =
-e^{0.18\mathrm{i}}\)</span> and <span class="math inline">\(m_2^2 =
-2.25\,e^{-0.18\mathrm{i}}\)</span>, which separate the two crossings,
-and the path is a circle of radius <span
-class="math inline">\(0.6\)</span> whose centre lies <span
-class="math inline">\(0.4\)</span> to the right of the threshold.</p>
-<p><strong>Referenced in:</strong> Figure 2</p>
-<p><strong>Animation:</strong> <a
-href="figures/BubbleThreshold.mp4">BubbleThreshold.mp4</a></p>
-<figure>
-<video src="figures/BubbleThreshold.mp4" style="width:100.0%"
-controls=""><a href="figures/BubbleThreshold.mp4">The Borel plane of the
-bubble along a closed path around its threshold</a></video>
-<figcaption aria-hidden="true">The Borel plane of the bubble along a
-closed path around its threshold</figcaption>
-</figure>
-<hr />
-<h2 id="the-bubble-around-its-threshold-in-terms-of-thimbles">The bubble
-around its threshold in terms of thimbles</h2>
-<p><strong>Description:</strong> The same path, now for the thimbles of
+(points), first of <span class="math inline">\(x_2\)</span> at <span
+class="math inline">\(\theta = 0.488\)</span> and then of <span
+class="math inline">\(x_1\)</span> at <span class="math inline">\(\theta
+= 0.508\)</span>.</p>
+<p><em>The thimbles</em> (lower left). The panel shows the thimbles of
 the one-dimensional integral <span class="math inline">\(\int_0^1
 F(x)^\kappa\,\mathrm{d}x\)</span> in the complex <span
-class="math inline">\(x\)</span> plane, with the frames in step with the
-Borel-plane animation. To match the phase of <span
+class="math inline">\(x\)</span> plane. To match the phase of <span
 class="math inline">\(\lambda &gt; 0\)</span>, we take <span
 class="math inline">\(\kappa = \lambda - \nu_1 - \nu_2\)</span> real and
 positive, as for <span class="math inline">\(\nu_1 = \nu_2 = 1\)</span>
@@ -212,34 +192,46 @@ class="math inline">\(\alpha_1\)</span> and <span
 class="math inline">\(\alpha_2\)</span> vanish, and solve <span
 class="math inline">\(F(x) = F(0)\,t\)</span> and <span
 class="math inline">\(F(x) = F(1)\,t\)</span> for <span
-class="math inline">\(0 \le t \le 1\)</span>. Along the path, <span
-class="math inline">\(\Lambda\)</span> winds once around zero, so the
-zeros of <span class="math inline">\(F\)</span>, a distance <span
-class="math inline">\(\sqrt{\Lambda}/|s|\)</span> apart, turn half a
-circle around <span class="math inline">\(x^*\)</span> and swap. A
-Stokes phenomenon occurs when an endpoint thimble runs into <span
-class="math inline">\(x^*\)</span>, at <span
+class="math inline">\(0 \le t \le 1\)</span>. The dashed line is the
+original contour <span class="math inline">\([0, 1]\)</span>.</p>
+<p><em>The Stokes jumps.</em> An endpoint thimble runs into <span
+class="math inline">\(x^*\)</span> when <span
 class="math inline">\(F(x^*)/F(0) \in (0, 1)\)</span>, which is the
 condition <span class="math inline">\(V_{12}/V_2 &gt; 1\)</span> for the
 singularity <span class="math inline">\(\log V_{12} +
 2\pi\mathrm{i}n\)</span> to cross the half-line of <span
-class="math inline">\(x_2\)</span>. The thimble then lights up in gold,
-and after the event it ends on the other zero: it has acquired the
-segment <span class="math inline">\(\mathcal{J}_{12}\)</span>. The
-thimble <span class="math inline">\(\mathcal{J}_2\)</span> jumps at
-<span class="math inline">\(\theta = 0.488\)</span> and <span
-class="math inline">\(\mathcal{J}_1\)</span> at <span
-class="math inline">\(\theta = 0.508\)</span>, at the same moments as
-the edges in the Borel plane. The dashed line is the original contour
-<span class="math inline">\([0, 1]\)</span>.</p>
+class="math inline">\(x_2\)</span>. The two pictures therefore light up
+together: the edge in the Borel plane and the thimble in the <span
+class="math inline">\(x\)</span> plane fire in the same frame, and the
+thimble jumps, <span class="math inline">\(\mathcal{J}_j \to
+\mathcal{J}_j + q\,K_{j,12}\,\mathcal{J}_{12}\)</span>, with <span
+class="math inline">\(q = e^{2\pi\mathrm{i}\epsilon}\)</span>. After the
+event, the thimble ends on the other zero: it has acquired the segment
+<span class="math inline">\(\mathcal{J}_{12}\)</span>. Along the path,
+<span class="math inline">\(\Lambda\)</span> winds once around zero, so
+the zeros of <span class="math inline">\(F\)</span>, a distance <span
+class="math inline">\(\sqrt{\Lambda}/|s|\)</span> apart, turn half a
+circle around <span class="math inline">\(x^*\)</span> and swap (grey
+trails). The thimble <span
+class="math inline">\(\mathcal{J}_{12}\)</span> thus returns with the
+opposite orientation, which is the sign of its return factor <span
+class="math inline">\(-q^{-1}\)</span>. In the two-dimensional integral,
+the same sign comes from the Gaussian prefactor <span
+class="math inline">\((\det Y_{12})^{-1/2}\)</span>, and the factor
+<span class="math inline">\(q^{-1}\)</span> from the winding of <span
+class="math inline">\(V_{12}\)</span>. The discontinuity across the
+threshold therefore localises onto <span
+class="math inline">\(\mathcal{J}_{12}\)</span>, the cut bubble.</p>
+<p><strong>Referenced in:</strong> Figure 2</p>
 <p><strong>Animation:</strong> <a
-href="figures/BubbleThimbles.mp4">BubbleThimbles.mp4</a></p>
+href="figures/BubbleThreshold.mp4">BubbleThreshold.mp4</a></p>
 <figure>
-<video src="figures/BubbleThimbles.mp4" style="width:100.0%"
-controls=""><a href="figures/BubbleThimbles.mp4">The thimbles of the
-bubble along a closed path around its threshold</a></video>
-<figcaption aria-hidden="true">The thimbles of the bubble along a closed
-path around its threshold</figcaption>
+<video src="figures/BubbleThreshold.mp4" style="width:100.0%"
+controls=""><a href="figures/BubbleThreshold.mp4">The bubble along a
+closed path around its threshold: the thimbles and the Borel
+plane</a></video>
+<figcaption aria-hidden="true">The bubble along a closed path around its
+threshold: the thimbles and the Borel plane</figcaption>
 </figure>
 <hr />
 <h2 id="the-monodromy-matrix">The monodromy matrix</h2>
@@ -257,36 +249,52 @@ class="math display">\[
 (\theta = 0.508).
 \]</span> No sector lies strictly between a tadpole and the bubble, so
 no third singularity can cross the segment between them, and the path
-shows no higher-order Stokes phenomenon: the Stokes constants <span
-class="math inline">\(K_{1,12}\)</span> and <span
-class="math inline">\(K_{2,12}\)</span>, both of magnitude one, stay
-fixed. After the jumps, <span
-class="math inline">\(\mathcal{J}_{12}\)</span> continues to the end of
-the path, where it returns as <span
+shows no higher-order Stokes phenomenon: the Stokes constants stay fixed
+along the path. On the sheet <span class="math inline">\(n = 1\)</span>,
+with the conventions of Eq. (7) of the paper, <span
+class="math display">\[
+K^{(1)}_{1,12} = +1, \qquad K^{(1)}_{2,12} = -1 .
+\]</span> We obtain both from the late terms of the tadpole series,
+which Eq. (7) relates to the bubble series with <span
+class="math inline">\(\beta_{j,12} = 1/2\)</span> in the one-dimensional
+form: the ratio of the two sides equals the integer to <span
+class="math inline">\(10^{-14}\)</span> at order 60, before and after
+the crossings. The exact jump of the endpoint thimble at each crossing
+returns the same integers to working precision.</p>
+<p>The integral itself does not jump. When a thimble <span
+class="math inline">\(\mathcal{J}_j\)</span> jumps to <span
+class="math inline">\(\mathcal{J}_j +
+q\,K_{j,12}\,\mathcal{J}_{12}\)</span>, the continued contour of the old
+thimble equals <span class="math inline">\(\mathcal{J}_j -
+q\,K_{j,12}\,\mathcal{J}_{12}\)</span> in terms of the new ones, as the
+update of the intersection numbers in Eq. (3) states. After the jumps,
+<span class="math inline">\(\mathcal{J}_{12}\)</span> continues to the
+end of the path, where it returns as <span
 class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>, while <span
 class="math inline">\(\mathcal{J}_1\)</span> and <span
 class="math inline">\(\mathcal{J}_2\)</span> return to themselves, as
 <span class="math inline">\(V_1\)</span> and <span
 class="math inline">\(V_2\)</span> do not depend on <span
 class="math inline">\(s\)</span>. The acquired <span
-class="math inline">\(q\,\mathcal{J}_{12}\)</span> thus ends as <span
-class="math inline">\(q\,(-q^{-1})\,\mathcal{J}_{12} =
--\mathcal{J}_{12}\)</span>, and on the basis <span
-class="math inline">\((\mathcal{J}_1, \mathcal{J}_2,
+class="math inline">\(-q\,K_{j,12}\,\mathcal{J}_{12}\)</span> thus ends
+as <span class="math inline">\(K_{j,12}\,\mathcal{J}_{12}\)</span>, and
+on the basis <span class="math inline">\((\mathcal{J}_1, \mathcal{J}_2,
 \mathcal{J}_{12})\)</span>, with the columns the images of the thimbles,
 <span class="math display">\[
 M_\Lambda = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\
--K_{1,12} &amp; -K_{2,12} &amp; -q^{-1} \end{pmatrix},
+K_{1,12} &amp; K_{2,12} &amp; -q^{-1} \end{pmatrix}
+= \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 1 &amp; -1
+&amp; -q^{-1} \end{pmatrix},
 \]</span> <span class="math display">\[
 M_\Lambda - 1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
-\\ -K_{1,12} &amp; -K_{2,12} &amp; -(1 + q^{-1}) \end{pmatrix}.
+\\ K_{1,12} &amp; K_{2,12} &amp; -(1 + q^{-1}) \end{pmatrix}.
 \]</span> The image of <span class="math inline">\(M_\Lambda -
 1\)</span> is spanned by <span
 class="math inline">\(\mathcal{J}_{12}\)</span>, so for the original
 contour <span class="math inline">\(\mathbb{R}_+^2 = \sum_j \kappa_j
 \mathcal{J}_j\)</span>, <span class="math display">\[
-\mathrm{Disc}_\Lambda I_{\nu_1\nu_2} = -\Big(K_{1,12}\,\kappa_1 +
-K_{2,12}\,\kappa_2 + \big(1 + q^{-1}\big)\,\kappa_{12}\Big)
+\mathrm{Disc}_\Lambda I_{\nu_1\nu_2} = \Big(K_{1,12}\,\kappa_1 +
+K_{2,12}\,\kappa_2 - \big(1 + q^{-1}\big)\,\kappa_{12}\Big)
 \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} :
 \]</span> the discontinuity localises onto the bubble thimble, the cut
 bubble. The return factor follows independently from the one-dimensional
@@ -299,11 +307,11 @@ class="math inline">\(\Lambda = 0\)</span>. Since <span
 class="math inline">\(\Lambda\)</span> is a square-root letter, the
 paper uses the doubled path, along which <span class="math display">\[
 M_\Lambda^2 - 1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
-\\ -(1 - q^{-1})\,K_{1,12} &amp; -(1 - q^{-1})\,K_{2,12} &amp; q^{-2} -
-1 \end{pmatrix}
+\\ (1 - q^{-1})\,K_{1,12} &amp; (1 - q^{-1})\,K_{2,12} &amp; q^{-2} - 1
+\end{pmatrix}
 \]</span> <span class="math display">\[
-= -2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp;
-0 &amp; 0 \\ K_{1,12} &amp; K_{2,12} &amp; 2 \end{pmatrix} +
+= 2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp;
+0 &amp; 0 \\ K_{1,12} &amp; K_{2,12} &amp; -2 \end{pmatrix} +
 O(\epsilon^2).
 \]</span></p>
 </body>
