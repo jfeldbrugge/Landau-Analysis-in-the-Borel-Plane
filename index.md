@@ -108,6 +108,20 @@ $$
 = 2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ K_{1,12} & K_{2,12} & -2 \end{pmatrix} + O(\epsilon^2).
 $$
 
+## The Stokes constants
+
+Collect the Stokes constants in one matrix $K^{(n)}$ for every sheet $n$, with $K^{(n)}_{jk}$ in row $j$ and column $k$, and the critical points in the order $(x_1, x_2, x_{12})$. The one-dimensional form gives every Borel transform in closed form. Along the endpoint thimble of $x_j$, write $F = F_j\,e^{-w}$, so that $w = u - \log V_j$ measures the distance from $\log V_j$ in the Borel plane. The Borel transform of the tadpole series is the Jacobian of the thimble,
+$$
+\mathcal{B}_j(w) = \frac{\mathrm{d}x}{\mathrm{d}w} = -\frac{F_j\,e^{-w}}{\sqrt{D(w)}}, \qquad D(w) = b^2 - 4ac + 4a\,F_j\,e^{-w},
+$$
+with $a = s$, $b = m_1^2 - m_2^2 - s$ and $c = m_2^2$. It is singular only where $D$ vanishes, which happens exactly at the singularities $\log V_{12} + 2\pi\mathrm{i}n$ of the bubble, on every sheet. A tadpole therefore sees the bubble and nothing else: it does not see the other tadpole, nor its own critical value on another sheet. The bubble, in turn, sees neither tadpole, as the hierarchical principle requires, since $K^{(n)}_{jk}$ vanishes unless the sector of $x_j$ lies in that of $x_k$. At the start of the path, apart from the bottom right entry discussed below,
+$$
+K^{(n)} = \begin{pmatrix} 0 & 0 & (-1)^{n+1} \\ 0 & 0 & (-1)^{n} \\ 0 & 0 & 0 \end{pmatrix}.
+$$
+To find the tadpole entries, match $\mathcal{B}_j$ near each singularity with Eq. (7), with $\beta_{j,12} = 1/2$ in the one-dimensional form, which gives $\mathcal{B}_j(w) \simeq \tfrac12 K^{(n)}_{j,12}\,h\,\big(F^{(n)}_{j,12} - w\big)^{-1/2}$, where $h = (F_{12}/s)^{1/2}$ fixes the orientation of $\mathcal{J}_{12}$. The result agrees with the integers to $10^{-4}$ for $-2 \le n \le 3$, and with the late-term fits for $n = 0, 1$ to $10^{-14}$. Since no higher-order Stokes phenomenon occurs, the same matrix holds all along the path around the threshold. The alternating signs record the principal branch of $\big(F^{(n)}_{j,12}\big)^{1/2}$ in Eq. (7), and reversing the orientation of $\mathcal{J}_{12}$ reverses the whole third column. Along a longer path, the sheet labels and the orientation of $\mathcal{J}_{12}$ move with the continuation, which is why the constants of the next section carry the values they take at their own crossings.
+
+The bottom right entry needs a separate word. The bubble series also has singularities at $\log V_{12} + 2\pi\mathrm{i}m$, $m \neq 0$, from the factor $\Gamma(\kappa + 1)/\Gamma(\kappa + 3/2)$ in $\int_{\mathcal{J}_{12}} F^\kappa\,\mathrm{d}x$, and a late-term fit with $\beta = 0$ gives a strength close to $\mp 2$ for $m = \pm 1$. These singularities stay a purely imaginary distance $2\pi\mathrm{i}m$ from $\log V_{12}$, so they never cross its half-line, cause no Stokes jump, and do not enter any monodromy matrix.
+
 ## All singular surfaces of the bubble
 
 The same analysis applies to every singular surface of the bubble. Its letters are the two masses, $m_1^2$ and $m_2^2$, the invariant $s$, and $\Lambda$, whose zero set in the $s$ plane consists of the threshold and the pseudo-threshold $s = (m_1 - m_2)^2$. For each surface $X$, we track the thimbles along a closed path $\gamma_X$ with the start of the animation, $s_0 = (m_1+m_2)^2 + 1$, at the masses above. The path runs straight to the surface, through the waypoint $s = 3.5 + 1.5\mathrm{i}$ for the surfaces at small $s$, encircles it once counterclockwise on a small circle, and returns the same way. At every crossing of a half-line by a singularity $\log V_{12} + 2\pi\mathrm{i}n$, the continued contour of the old thimble becomes $\mathcal{J}_j + \mu\,q^n K^{(n)}_{j,12}\,\mathcal{J}_{12}$, by the update of the intersection numbers in Eq. (3), and we compute each Stokes constant from the exact jump of the endpoint thimble. At the end of the path, each thimble returns with the factor $q^{w_j}$, times the sign of the orientation of $\mathcal{J}_{12}$.

@@ -322,6 +322,76 @@ M_\Lambda^2 - I = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
 0 &amp; 0 \\ K_{1,12} &amp; K_{2,12} &amp; -2 \end{pmatrix} +
 O(\epsilon^2).
 \]</span></p>
+<h2 id="the-stokes-constants">The Stokes constants</h2>
+<p>Collect the Stokes constants in one matrix <span
+class="math inline">\(K^{(n)}\)</span> for every sheet <span
+class="math inline">\(n\)</span>, with <span
+class="math inline">\(K^{(n)}_{jk}\)</span> in row <span
+class="math inline">\(j\)</span> and column <span
+class="math inline">\(k\)</span>, and the critical points in the order
+<span class="math inline">\((x_1, x_2, x_{12})\)</span>. The
+one-dimensional form gives every Borel transform in closed form. Along
+the endpoint thimble of <span class="math inline">\(x_j\)</span>, write
+<span class="math inline">\(F = F_j\,e^{-w}\)</span>, so that <span
+class="math inline">\(w = u - \log V_j\)</span> measures the distance
+from <span class="math inline">\(\log V_j\)</span> in the Borel plane.
+The Borel transform of the tadpole series is the Jacobian of the
+thimble, <span class="math display">\[
+\mathcal{B}_j(w) = \frac{\mathrm{d}x}{\mathrm{d}w} =
+-\frac{F_j\,e^{-w}}{\sqrt{D(w)}}, \qquad D(w) = b^2 - 4ac +
+4a\,F_j\,e^{-w},
+\]</span> with <span class="math inline">\(a = s\)</span>, <span
+class="math inline">\(b = m_1^2 - m_2^2 - s\)</span> and <span
+class="math inline">\(c = m_2^2\)</span>. It is singular only where
+<span class="math inline">\(D\)</span> vanishes, which happens exactly
+at the singularities <span class="math inline">\(\log V_{12} +
+2\pi\mathrm{i}n\)</span> of the bubble, on every sheet. A tadpole
+therefore sees the bubble and nothing else: it does not see the other
+tadpole, nor its own critical value on another sheet. The bubble, in
+turn, sees neither tadpole, as the hierarchical principle requires,
+since <span class="math inline">\(K^{(n)}_{jk}\)</span> vanishes unless
+the sector of <span class="math inline">\(x_j\)</span> lies in that of
+<span class="math inline">\(x_k\)</span>. At the start of the path,
+apart from the bottom right entry discussed below, <span
+class="math display">\[
+K^{(n)} = \begin{pmatrix} 0 &amp; 0 &amp; (-1)^{n+1} \\ 0 &amp; 0 &amp;
+(-1)^{n} \\ 0 &amp; 0 &amp; 0 \end{pmatrix}.
+\]</span> To find the tadpole entries, match <span
+class="math inline">\(\mathcal{B}_j\)</span> near each singularity with
+Eq. (7), with <span class="math inline">\(\beta_{j,12} = 1/2\)</span> in
+the one-dimensional form, which gives <span
+class="math inline">\(\mathcal{B}_j(w) \simeq \tfrac12
+K^{(n)}_{j,12}\,h\,\big(F^{(n)}_{j,12} - w\big)^{-1/2}\)</span>, where
+<span class="math inline">\(h = (F_{12}/s)^{1/2}\)</span> fixes the
+orientation of <span class="math inline">\(\mathcal{J}_{12}\)</span>.
+The result agrees with the integers to <span
+class="math inline">\(10^{-4}\)</span> for <span
+class="math inline">\(-2 \le n \le 3\)</span>, and with the late-term
+fits for <span class="math inline">\(n = 0, 1\)</span> to <span
+class="math inline">\(10^{-14}\)</span>. Since no higher-order Stokes
+phenomenon occurs, the same matrix holds all along the path around the
+threshold. The alternating signs record the principal branch of <span
+class="math inline">\(\big(F^{(n)}_{j,12}\big)^{1/2}\)</span> in Eq.
+(7), and reversing the orientation of <span
+class="math inline">\(\mathcal{J}_{12}\)</span> reverses the whole third
+column. Along a longer path, the sheet labels and the orientation of
+<span class="math inline">\(\mathcal{J}_{12}\)</span> move with the
+continuation, which is why the constants of the next section carry the
+values they take at their own crossings.</p>
+<p>The bottom right entry needs a separate word. The bubble series also
+has singularities at <span class="math inline">\(\log V_{12} +
+2\pi\mathrm{i}m\)</span>, <span class="math inline">\(m \neq 0\)</span>,
+from the factor <span class="math inline">\(\Gamma(\kappa +
+1)/\Gamma(\kappa + 3/2)\)</span> in <span
+class="math inline">\(\int_{\mathcal{J}_{12}}
+F^\kappa\,\mathrm{d}x\)</span>, and a late-term fit with <span
+class="math inline">\(\beta = 0\)</span> gives a strength close to <span
+class="math inline">\(\mp 2\)</span> for <span class="math inline">\(m =
+\pm 1\)</span>. These singularities stay a purely imaginary distance
+<span class="math inline">\(2\pi\mathrm{i}m\)</span> from <span
+class="math inline">\(\log V_{12}\)</span>, so they never cross its
+half-line, cause no Stokes jump, and do not enter any monodromy
+matrix.</p>
 <h2 id="all-singular-surfaces-of-the-bubble">All singular surfaces of
 the bubble</h2>
 <p>The same analysis applies to every singular surface of the bubble.
