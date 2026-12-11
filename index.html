@@ -46,41 +46,114 @@ Borel Plane</em></h1>
 McLeod</p>
 </header>
 <p>This page accompanies the paper <em>Landau Analysis in the Borel
-Plane</em> [arXiv link to follow]. Its animation follows the Borel plane
-of the bubble integral along a closed path around its threshold, the
-motion behind Figure 2 of the paper.</p>
+Plane</em> [arXiv link to follow]. Its two animations follow the
+simplest Feynman integral with a Stokes phenomenon, the one-loop bubble,
+along a closed path around its threshold: the first in the Borel plane,
+as in Figure 2 of the paper, and the second in terms of the Lefschetz
+thimbles. The page ends with the monodromy matrix of this path.</p>
 <hr />
-<h2 id="the-bubble-around-its-threshold">The bubble around its
-threshold</h2>
-<p><strong>Description:</strong> The Lee–Pomeransky representation of
-the one-loop bubble with masses <span class="math inline">\(m_1\)</span>
-and <span class="math inline">\(m_2\)</span> has three critical points:
-the tadpoles <span class="math inline">\(x_1\)</span> and <span
-class="math inline">\(x_2\)</span>, where one Feynman parameter
-vanishes, and the bubble <span class="math inline">\(x_{12}\)</span> in
-the interior. Their critical values <span class="math inline">\(V_1 =
--1/(4m_1^2)\)</span>, <span class="math inline">\(V_2 =
--1/(4m_2^2)\)</span> and <span class="math inline">\(V_{12} =
-s/\Lambda\)</span>, with the Källén function <span
-class="math inline">\(\Lambda = \big(s - (m_1+m_2)^2\big)\big(s -
-(m_1-m_2)^2\big)\)</span>, set the singularities <span
-class="math inline">\(\log V_k + 2\pi\mathrm{i}n\)</span> of the Borel
-transforms, one for every sheet <span class="math inline">\(n\)</span>.
-The left panel shows the closed path in the complex <span
-class="math inline">\(s\)</span> plane, around the threshold <span
-class="math inline">\(s = (m_1+m_2)^2\)</span>, where <span
-class="math inline">\(\Lambda = 0\)</span>. The right panel shows the
-Borel plane, where the critical values of the tadpoles stay fixed, each
-with its half-line (red), along which the Laplace integral runs. Since
-<span class="math inline">\(V_{12}\)</span> has a simple pole at the
+<h2 id="the-bubble-integral">The bubble integral</h2>
+<p>The one-loop bubble, with external momentum <span
+class="math inline">\(p\)</span>, <span class="math inline">\(p^2 =
+s\)</span>, and internal masses <span class="math inline">\(m_1\)</span>
+and <span class="math inline">\(m_2\)</span>,</p>
+<figure>
+<img src="figures/Bubble.svg" style="width:40.0%"
+alt="The one-loop bubble" />
+<figcaption aria-hidden="true">The one-loop bubble</figcaption>
+</figure>
+<p>is the family of integrals <span class="math display">\[
+I_{\nu_1\nu_2} = \int \frac{\mathrm{d}^D k}{\mathrm{i}\pi^{D/2}}\,
+\frac{1}{\big(-k^2 + m_1^2\big)^{\nu_1}\big(-(k+p)^2 +
+m_2^2\big)^{\nu_2}} ,
+\]</span> with <span class="math inline">\(D = 4 - 2\epsilon\)</span>.
+In the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a
+two-dimensional integral over the Feynman parameters <span
+class="math inline">\(\alpha_1\)</span> and <span
+class="math inline">\(\alpha_2\)</span> of the two propagators, <span
+class="math display">\[
+I_{\nu_1\nu_2} = \frac{\Gamma(\lambda)}{\Gamma\big(2\lambda - \nu_1 -
+\nu_2\big)} \int_0^\infty\!\!\int_0^\infty
+\frac{\mathrm{d}\alpha_1\,\alpha_1^{\nu_1-1}}{\Gamma(\nu_1)}\,\frac{\mathrm{d}\alpha_2\,\alpha_2^{\nu_2-1}}{\Gamma(\nu_2)}\;
+G^{-\lambda} ,
+\qquad
+G = \alpha_1 + \alpha_2 + m_1^2\alpha_1^2 + m_2^2\alpha_2^2 + \big(m_1^2
++ m_2^2 - s\big)\,\alpha_1\alpha_2 ,
+\]</span> with <span class="math inline">\(\lambda = D/2\)</span>. The
+first two terms of <span class="math inline">\(G\)</span> form the
+Symanzik polynomial <span class="math inline">\(\mathcal{U}\)</span>,
+the rest <span class="math inline">\(\mathcal{F}\)</span>. The exponent
+<span class="math inline">\(-\lambda \log G\)</span> has one critical
+point in the interior of the quadrant, the bubble <span
+class="math inline">\(x_{12}\)</span>, and one on each edge, the
+tadpoles <span class="math inline">\(x_1\)</span> on <span
+class="math inline">\(\alpha_2 = 0\)</span> and <span
+class="math inline">\(x_2\)</span> on <span
+class="math inline">\(\alpha_1 = 0\)</span>. Their critical values are
+<span class="math display">\[
+V_1 = -\frac{1}{4m_1^2}, \qquad V_2 = -\frac{1}{4m_2^2}, \qquad V_{12} =
+\frac{s}{\Lambda},
+\]</span> with the Källén function <span class="math inline">\(\Lambda =
+\big(s - (m_1+m_2)^2\big)\big(s - (m_1-m_2)^2\big)\)</span>. The thimble
+<span class="math inline">\(\mathcal{J}_{12}\)</span> is
+two-dimensional, while <span
+class="math inline">\(\mathcal{J}_1\)</span> and <span
+class="math inline">\(\mathcal{J}_2\)</span> are one-dimensional and lie
+in the edges.</p>
+<p><strong>One dimension.</strong> The integral reduces to one
+dimension. Write <span class="math inline">\(\alpha_1 = \rho x\)</span>
+and <span class="math inline">\(\alpha_2 = \rho(1 - x)\)</span>, with
+<span class="math inline">\(\rho &gt; 0\)</span> and <span
+class="math inline">\(0 \le x \le 1\)</span>, so that <span
+class="math inline">\(G = \rho + \rho^2 F(x)\)</span> with <span
+class="math display">\[
+F(x) = s x^2 + \big(m_1^2 - m_2^2 - s\big)\,x + m_2^2 .
+\]</span> The integral over <span class="math inline">\(\rho\)</span> is
+a beta function, and leaves the Feynman-parameter integral <span
+class="math display">\[
+I_{\nu_1\nu_2} = \frac{\Gamma(\nu_1 + \nu_2 -
+\lambda)}{\Gamma(\nu_1)\,\Gamma(\nu_2)} \int_0^1 \mathrm{d}x\;
+x^{\nu_1-1}(1-x)^{\nu_2-1}\, F(x)^{\kappa}, \qquad \kappa = \lambda -
+\nu_1 - \nu_2 .
+\]</span> The one-dimensional integral keeps the critical values. At its
+critical point <span class="math inline">\(x^* = (s - m_1^2 +
+m_2^2)/(2s)\)</span> and at its endpoints, <span
+class="math inline">\(F\)</span> takes the values <span
+class="math inline">\(F(x^*) = -\Lambda/(4s)\)</span>, <span
+class="math inline">\(F(0) = m_2^2\)</span> and <span
+class="math inline">\(F(1) = m_1^2\)</span>, that is, <span
+class="math inline">\(F = -1/(4V)\)</span> at <span
+class="math inline">\(x_{12}\)</span>, <span
+class="math inline">\(x_2\)</span> and <span
+class="math inline">\(x_1\)</span>. The singulants <span
+class="math inline">\(\log V_k - \log V_j = \log F_j - \log F_k\)</span>
+therefore coincide, and so do the Stokes phenomena. We checked the
+reduction numerically against the two-dimensional integral.</p>
+<hr />
+<h2 id="the-bubble-around-its-threshold-in-the-borel-plane">The bubble
+around its threshold in the Borel plane</h2>
+<p><strong>Description:</strong> The left panel shows the closed path in
+the complex <span class="math inline">\(s\)</span> plane, around the
+threshold <span class="math inline">\(s = (m_1+m_2)^2\)</span>, where
+<span class="math inline">\(\Lambda = 0\)</span>. The right panel shows
+the Borel plane, with the singularities <span class="math inline">\(\log
+V_k + 2\pi\mathrm{i}n\)</span> of the Borel transforms, one for every
+sheet <span class="math inline">\(n\)</span>. The critical values of the
+tadpoles stay fixed, and the Laplace integral of each tadpole runs along
+its half-line, the horizontal line to the right of <span
+class="math inline">\(\log V_j\)</span>. Since <span
+class="math inline">\(V_{12}\)</span> has a simple pole at the
 threshold, the column of singularities <span class="math inline">\(\log
 V_{12} + 2\pi\mathrm{i}n\)</span> (purple) moves down by <span
 class="math inline">\(2\pi\)</span>, and every singularity ends where
-its neighbour began (open circles). On the way, the copy <span
-class="math inline">\(\log V_{12} + 2\pi\mathrm{i}\)</span> (bold)
-crosses the half-lines of <span class="math inline">\(x_2\)</span> and
-<span class="math inline">\(x_1\)</span> (stars), to which it is Stokes
-adjacent (dashed edges). At each crossing, the thimble of the tadpole
+its neighbour began (open circles). The red edges join the singularity
+<span class="math inline">\(\log V_{12} + 2\pi\mathrm{i}\)</span> (bold)
+to the tadpoles, to which it is Stokes adjacent. An edge fires, and
+lights up in gold, when it turns horizontal with <span
+class="math inline">\(\log V_{12} + 2\pi\mathrm{i}\)</span> to its
+right: the singularity then crosses the half-line of the tadpole
+(points), first of <span class="math inline">\(x_2\)</span> and then of
+<span class="math inline">\(x_1\)</span>, and the thimble of the tadpole
 jumps, <span class="math inline">\(\mathcal{J}_j \to \mathcal{J}_j +
 q\,K_{j,12}\,\mathcal{J}_{12}\)</span>, with <span
 class="math inline">\(q = e^{2\pi\mathrm{i}\epsilon}\)</span>. The
@@ -91,13 +164,13 @@ multiplies it by <span class="math inline">\(q^{-1}\)</span> and the
 Gaussian prefactor <span class="math inline">\((\det
 Y_{12})^{-1/2}\)</span> changes sign. The discontinuity across the
 threshold therefore localises onto <span
-class="math inline">\(\mathcal{J}_{12}\)</span>, the cut bubble. No
-third critical value lies between a tadpole and the bubble, so the
-Stokes constants stay fixed, and the path shows no higher-order Stokes
-phenomenon. The masses carry small opposite phases, <span
-class="math inline">\(m_1^2 = e^{0.18\mathrm{i}}\)</span> and <span
-class="math inline">\(m_2^2 = 2.25\,e^{-0.18\mathrm{i}}\)</span>, which
-separate the two half-lines.</p>
+class="math inline">\(\mathcal{J}_{12}\)</span>, the cut bubble. The
+masses carry small opposite phases, <span class="math inline">\(m_1^2 =
+e^{0.18\mathrm{i}}\)</span> and <span class="math inline">\(m_2^2 =
+2.25\,e^{-0.18\mathrm{i}}\)</span>, which separate the two crossings,
+and the path is a circle of radius <span
+class="math inline">\(0.6\)</span> whose centre lies <span
+class="math inline">\(0.4\)</span> to the right of the threshold.</p>
 <p><strong>Referenced in:</strong> Figure 2</p>
 <p><strong>Animation:</strong> <a
 href="figures/BubbleThreshold.mp4">BubbleThreshold.mp4</a></p>
@@ -108,5 +181,130 @@ bubble along a closed path around its threshold</a></video>
 <figcaption aria-hidden="true">The Borel plane of the bubble along a
 closed path around its threshold</figcaption>
 </figure>
+<hr />
+<h2 id="the-bubble-around-its-threshold-in-terms-of-thimbles">The bubble
+around its threshold in terms of thimbles</h2>
+<p><strong>Description:</strong> The same path, now for the thimbles of
+the one-dimensional integral <span class="math inline">\(\int_0^1
+F(x)^\kappa\,\mathrm{d}x\)</span> in the complex <span
+class="math inline">\(x\)</span> plane, with the frames in step with the
+Borel-plane animation. To match the phase of <span
+class="math inline">\(\lambda &gt; 0\)</span>, we take <span
+class="math inline">\(\kappa = \lambda - \nu_1 - \nu_2\)</span> real and
+positive, as for <span class="math inline">\(\nu_1 = \nu_2 = 1\)</span>
+in <span class="math inline">\(D = 6 - 2\epsilon\)</span>. The
+background shows <span class="math inline">\(\log|F|\)</span>, red where
+the integrand <span class="math inline">\(|F|^\kappa\)</span> grows and
+blue where it decays. The thimbles keep the phase of <span
+class="math inline">\(F\)</span> fixed and lower <span
+class="math inline">\(|F|\)</span>, so they end on the zeros of <span
+class="math inline">\(F\)</span> (crosses), the branch points of the
+integrand. Since <span class="math inline">\(F(x) - F(x^*) = s\,(x -
+x^*)^2\)</span>, the thimble <span
+class="math inline">\(\mathcal{J}_{12}\)</span> (purple) is the straight
+segment between the two zeros, through the critical point <span
+class="math inline">\(x^*\)</span>. The thimbles <span
+class="math inline">\(\mathcal{J}_2\)</span> (green) and <span
+class="math inline">\(\mathcal{J}_1\)</span> (blue) start at the
+endpoints <span class="math inline">\(x = 0\)</span> and <span
+class="math inline">\(x = 1\)</span>, where <span
+class="math inline">\(\alpha_1\)</span> and <span
+class="math inline">\(\alpha_2\)</span> vanish, and solve <span
+class="math inline">\(F(x) = F(0)\,t\)</span> and <span
+class="math inline">\(F(x) = F(1)\,t\)</span> for <span
+class="math inline">\(0 \le t \le 1\)</span>. Along the path, <span
+class="math inline">\(\Lambda\)</span> winds once around zero, so the
+zeros of <span class="math inline">\(F\)</span>, a distance <span
+class="math inline">\(\sqrt{\Lambda}/|s|\)</span> apart, turn half a
+circle around <span class="math inline">\(x^*\)</span> and swap. A
+Stokes phenomenon occurs when an endpoint thimble runs into <span
+class="math inline">\(x^*\)</span>, at <span
+class="math inline">\(F(x^*)/F(0) \in (0, 1)\)</span>, which is the
+condition <span class="math inline">\(V_{12}/V_2 &gt; 1\)</span> for the
+singularity <span class="math inline">\(\log V_{12} +
+2\pi\mathrm{i}n\)</span> to cross the half-line of <span
+class="math inline">\(x_2\)</span>. The thimble then lights up in gold,
+and after the event it ends on the other zero: it has acquired the
+segment <span class="math inline">\(\mathcal{J}_{12}\)</span>. The
+thimble <span class="math inline">\(\mathcal{J}_2\)</span> jumps at
+<span class="math inline">\(\theta = 0.488\)</span> and <span
+class="math inline">\(\mathcal{J}_1\)</span> at <span
+class="math inline">\(\theta = 0.508\)</span>, at the same moments as
+the edges in the Borel plane. The dashed line is the original contour
+<span class="math inline">\([0, 1]\)</span>.</p>
+<p><strong>Animation:</strong> <a
+href="figures/BubbleThimbles.mp4">BubbleThimbles.mp4</a></p>
+<figure>
+<video src="figures/BubbleThimbles.mp4" style="width:100.0%"
+controls=""><a href="figures/BubbleThimbles.mp4">The thimbles of the
+bubble along a closed path around its threshold</a></video>
+<figcaption aria-hidden="true">The thimbles of the bubble along a closed
+path around its threshold</figcaption>
+</figure>
+<hr />
+<h2 id="the-monodromy-matrix">The monodromy matrix</h2>
+<p>The ordered product of the Stokes jumps and the return factors gives
+the monodromy matrix <span class="math inline">\(M_\Lambda\)</span> of
+Eq. (8) of the paper. Along the path, the thimbles undergo two Stokes
+jumps, both downward crossings (<span class="math inline">\(\mu =
+-1\)</span>) of the singularity on the sheet <span
+class="math inline">\(n = 1\)</span>, so by Eq. (3) <span
+class="math display">\[
+\mathcal{J}_2 \to \mathcal{J}_2 + q\,K_{2,12}\,\mathcal{J}_{12} \quad
+(\theta = 0.488),
+\]</span> <span class="math display">\[
+\mathcal{J}_1 \to \mathcal{J}_1 + q\,K_{1,12}\,\mathcal{J}_{12} \quad
+(\theta = 0.508).
+\]</span> No sector lies strictly between a tadpole and the bubble, so
+no third singularity can cross the segment between them, and the path
+shows no higher-order Stokes phenomenon: the Stokes constants <span
+class="math inline">\(K_{1,12}\)</span> and <span
+class="math inline">\(K_{2,12}\)</span>, both of magnitude one, stay
+fixed. After the jumps, <span
+class="math inline">\(\mathcal{J}_{12}\)</span> continues to the end of
+the path, where it returns as <span
+class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>, while <span
+class="math inline">\(\mathcal{J}_1\)</span> and <span
+class="math inline">\(\mathcal{J}_2\)</span> return to themselves, as
+<span class="math inline">\(V_1\)</span> and <span
+class="math inline">\(V_2\)</span> do not depend on <span
+class="math inline">\(s\)</span>. The acquired <span
+class="math inline">\(q\,\mathcal{J}_{12}\)</span> thus ends as <span
+class="math inline">\(q\,(-q^{-1})\,\mathcal{J}_{12} =
+-\mathcal{J}_{12}\)</span>, and on the basis <span
+class="math inline">\((\mathcal{J}_1, \mathcal{J}_2,
+\mathcal{J}_{12})\)</span>, with the columns the images of the thimbles,
+<span class="math display">\[
+M_\Lambda = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\
+-K_{1,12} &amp; -K_{2,12} &amp; -q^{-1} \end{pmatrix},
+\]</span> <span class="math display">\[
+M_\Lambda - 1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
+\\ -K_{1,12} &amp; -K_{2,12} &amp; -(1 + q^{-1}) \end{pmatrix}.
+\]</span> The image of <span class="math inline">\(M_\Lambda -
+1\)</span> is spanned by <span
+class="math inline">\(\mathcal{J}_{12}\)</span>, so for the original
+contour <span class="math inline">\(\mathbb{R}_+^2 = \sum_j \kappa_j
+\mathcal{J}_j\)</span>, <span class="math display">\[
+\mathrm{Disc}_\Lambda I_{\nu_1\nu_2} = -\Big(K_{1,12}\,\kappa_1 +
+K_{2,12}\,\kappa_2 + \big(1 + q^{-1}\big)\,\kappa_{12}\Big)
+\int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} :
+\]</span> the discontinuity localises onto the bubble thimble, the cut
+bubble. The return factor follows independently from the one-dimensional
+form, where <span class="math inline">\(\int_{\mathcal{J}_{12}}
+F^\kappa\,\mathrm{d}x\)</span> is proportional to <span
+class="math inline">\(\Lambda^{\kappa + 1/2}\)</span> and gains <span
+class="math inline">\(e^{2\pi\mathrm{i}(\kappa + 1/2)} =
+-e^{2\pi\mathrm{i}\lambda} = -q^{-1}\)</span> around <span
+class="math inline">\(\Lambda = 0\)</span>. Since <span
+class="math inline">\(\Lambda\)</span> is a square-root letter, the
+paper uses the doubled path, along which <span class="math display">\[
+M_\Lambda^2 - 1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
+\\ -(1 - q^{-1})\,K_{1,12} &amp; -(1 - q^{-1})\,K_{2,12} &amp; q^{-2} -
+1 \end{pmatrix}
+\]</span> <span class="math display">\[
+= -2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp;
+0 &amp; 0 \\ K_{1,12} &amp; K_{2,12} &amp; 2 \end{pmatrix} +
+O(\epsilon^2).
+\]</span></p>
 </body>
 </html>
