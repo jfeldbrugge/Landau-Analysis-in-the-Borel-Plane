@@ -75,18 +75,18 @@ The one-dimensional integral keeps the critical values. At its critical point $x
 
 ## The monodromy matrix
 
-The ordered product of the Stokes jumps and the return factors gives the monodromy matrix $M_\Lambda$ of Eq. (8) of the paper. Along the path, the thimbles undergo two Stokes jumps, both downward crossings ($\mu = -1$) of the singularity on the sheet $n = 1$, so by Eq. (3)
+The ordered product of the Stokes jumps and the return factors gives the monodromy matrix $M_\Lambda$ of Eq. (9) of the paper. Along the path, the thimbles undergo two Stokes jumps, both downward crossings ($\mu = -1$) of the singularity on the sheet $n = 1$, so by Eq. (3)
 $$
 \mathcal{J}_2 \to \mathcal{J}_2 + q\,K_{2,12}\,\mathcal{J}_{12} \quad (\theta = 0.488),
 $$
 $$
 \mathcal{J}_1 \to \mathcal{J}_1 + q\,K_{1,12}\,\mathcal{J}_{12} \quad (\theta = 0.508).
 $$
-No sector lies strictly between a tadpole and the bubble, so no third singularity can cross the segment between them, and the path shows no higher-order Stokes phenomenon: the Stokes constants stay fixed along the path. On the sheet $n = 1$, with the conventions of Eq. (7) of the paper,
+No sector lies strictly between a tadpole and the bubble, so no third singularity can cross the segment between them, and the path shows no higher-order Stokes phenomenon: the Stokes constants stay fixed along the path. On the sheet $n = 1$, with the conventions of Eq. (8) of the paper,
 $$
 K^{(1)}_{1,12} = +1, \qquad K^{(1)}_{2,12} = -1 .
 $$
-We obtain both from the late terms of the tadpole series, which Eq. (7) relates to the bubble series with $\beta_{j,12} = 1/2$ in the one-dimensional form: the ratio of the two sides equals the integer to $10^{-14}$ at order 60, before and after the crossings. The exact jump of the endpoint thimble at each crossing returns the same integers to working precision.
+We obtain both from the late terms of the tadpole series, which Eq. (8) relates to the bubble series with $\beta_{j,12} = 1/2$ in the one-dimensional form: the ratio of the two sides equals the integer to $10^{-14}$ at order 60, before and after the crossings. The exact jump of the endpoint thimble at each crossing returns the same integers to working precision.
 
 The integral itself does not jump. When a thimble $\mathcal{J}_j$ jumps to $\mathcal{J}_j + q\,K_{j,12}\,\mathcal{J}_{12}$, the continued contour of the old thimble equals $\mathcal{J}_j - q\,K_{j,12}\,\mathcal{J}_{12}$ in terms of the new ones, as the update of the intersection numbers in Eq. (3) states. After the jumps, $\mathcal{J}_{12}$ continues to the end of the path, where it returns as $-q^{-1}\mathcal{J}_{12}$, while $\mathcal{J}_1$ and $\mathcal{J}_2$ return to themselves, as $V_1$ and $V_2$ do not depend on $s$. The acquired $-q\,K_{j,12}\,\mathcal{J}_{12}$ thus ends as $K_{j,12}\,\mathcal{J}_{12}$, and on the basis $(\mathcal{J}_1, \mathcal{J}_2, \mathcal{J}_{12})$, with the columns the images of the thimbles,
 $$
@@ -118,7 +118,7 @@ with $a = s$, $b = m_1^2 - m_2^2 - s$ and $c = m_2^2$. It is singular only where
 $$
 K^{(n)} = \begin{pmatrix} 0 & 0 & (-1)^{n+1} \\ 0 & 0 & (-1)^{n} \\ 0 & 0 & 0 \end{pmatrix}.
 $$
-To find the tadpole entries, match $\mathcal{B}_j$ near each singularity with Eq. (7), with $\beta_{j,12} = 1/2$ in the one-dimensional form, which gives $\mathcal{B}_j(w) \simeq \tfrac12 K^{(n)}_{j,12}\,h\,\big(F^{(n)}_{j,12} - w\big)^{-1/2}$, where $h = (F_{12}/s)^{1/2}$ fixes the orientation of $\mathcal{J}_{12}$. The result agrees with the integers to $10^{-4}$ for $-2 \le n \le 3$, and with the late-term fits for $n = 0, 1$ to $10^{-14}$. Since no higher-order Stokes phenomenon occurs, the same matrix holds all along the path around the threshold. The alternating signs record the principal branch of $\big(F^{(n)}_{j,12}\big)^{1/2}$ in Eq. (7), and reversing the orientation of $\mathcal{J}_{12}$ reverses the whole third column. Along a longer path, the sheet labels and the orientation of $\mathcal{J}_{12}$ move with the continuation, which is why the constants of the next section carry the values they take at their own crossings.
+To find the tadpole entries, match $\mathcal{B}_j$ near each singularity with Eq. (8), with $\beta_{j,12} = 1/2$ in the one-dimensional form, which gives $\mathcal{B}_j(w) \simeq \tfrac12 K^{(n)}_{j,12}\,h\,\big(F^{(n)}_{j,12} - w\big)^{-1/2}$, where $h = (F_{12}/s)^{1/2}$ fixes the orientation of $\mathcal{J}_{12}$. The result agrees with the integers to $10^{-4}$ for $-2 \le n \le 3$, and with the late-term fits for $n = 0, 1$ to $10^{-14}$. Since no higher-order Stokes phenomenon occurs, the same matrix holds all along the path around the threshold. The alternating signs record the principal branch of $\big(F^{(n)}_{j,12}\big)^{1/2}$ in Eq. (8), and reversing the orientation of $\mathcal{J}_{12}$ reverses the whole third column. Along a longer path, the sheet labels and the orientation of $\mathcal{J}_{12}$ move with the continuation, which is why the constants of the next section carry the values they take at their own crossings.
 
 The bottom right entry needs a separate word. The bubble series also has singularities at $\log V_{12} + 2\pi\mathrm{i}m$, $m \neq 0$, from the factor $\Gamma(\kappa + 1)/\Gamma(\kappa + 3/2)$ in $\int_{\mathcal{J}_{12}} F^\kappa\,\mathrm{d}x$, and a late-term fit with $\beta = 0$ gives a strength close to $\mp 2$ for $m = \pm 1$. These singularities stay a purely imaginary distance $2\pi\mathrm{i}m$ from $\log V_{12}$, so they never cross its half-line, cause no Stokes jump, and do not enter any monodromy matrix.
 
