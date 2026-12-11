@@ -94,15 +94,15 @@ M_\Lambda = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ K_{1,12} & K_{2,12} & -q^{
 = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 1 & -1 & -q^{-1} \end{pmatrix},
 $$
 $$
-M_\Lambda - 1 = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ K_{1,12} & K_{2,12} & -(1 + q^{-1}) \end{pmatrix}.
+M_\Lambda - I = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ K_{1,12} & K_{2,12} & -(1 + q^{-1}) \end{pmatrix},
 $$
-The image of $M_\Lambda - 1$ is spanned by $\mathcal{J}_{12}$, so for the original contour $\mathbb{R}_+^2 = \sum_j \kappa_j \mathcal{J}_j$,
+with $I$ the identity matrix. The image of $M_\Lambda - I$ is spanned by $\mathcal{J}_{12}$, so for the original contour $\mathbb{R}_+^2 = \sum_j \kappa_j \mathcal{J}_j$,
 $$
 \mathrm{Disc}_\Lambda I_{\nu_1\nu_2} = \Big(K_{1,12}\,\kappa_1 + K_{2,12}\,\kappa_2 - \big(1 + q^{-1}\big)\,\kappa_{12}\Big) \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} :
 $$
 the discontinuity localises onto the bubble thimble, the cut bubble. The return factor follows independently from the one-dimensional form, where $\int_{\mathcal{J}_{12}} F^\kappa\,\mathrm{d}x$ is proportional to $\Lambda^{\kappa + 1/2}$ and gains $e^{2\pi\mathrm{i}(\kappa + 1/2)} = -e^{2\pi\mathrm{i}\lambda} = -q^{-1}$ around $\Lambda = 0$. Since $\Lambda$ is a square-root letter, the paper uses the doubled path, along which
 $$
-M_\Lambda^2 - 1 = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ (1 - q^{-1})\,K_{1,12} & (1 - q^{-1})\,K_{2,12} & q^{-2} - 1 \end{pmatrix}
+M_\Lambda^2 - I = \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ (1 - q^{-1})\,K_{1,12} & (1 - q^{-1})\,K_{2,12} & q^{-2} - 1 \end{pmatrix}
 $$
 $$
 = 2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ K_{1,12} & K_{2,12} & -2 \end{pmatrix} + O(\epsilon^2).
@@ -144,4 +144,4 @@ $$
 $$
 The two jumps lie on different sheets, so they do not cancel. The discontinuity in $s$ localises onto the bubble and carries no tadpole of its own.
 
-For every surface, $M_X - 1$ has rank one, with image $\mathcal{J}_j$ for the masses and $\mathcal{J}_{12}$ for $s$ and $\Lambda$. As a control, loops around $s = \pm(m_1^2 - m_2^2)$, where $V_{12}$ equals a tadpole value but the integral stays regular, cross the half-lines four times with cancelling jumps and give $M = 1$. The matrices for the pseudo-threshold and for $s = 0$ depend on the route from the base point, but only up to conjugation.
+For every surface, $M_X - I$ has rank one, with image $\mathcal{J}_j$ for the masses and $\mathcal{J}_{12}$ for $s$ and $\Lambda$. As a control, loops around $s = \pm(m_1^2 - m_2^2)$, where $V_{12}$ equals a tadpole value but the integral stays regular, cross the half-lines four times with cancelling jumps and give $M = I$. The matrices for the pseudo-threshold and for $s = 0$ depend on the route from the base point, but only up to conjugation.
