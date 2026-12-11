@@ -50,7 +50,8 @@ Plane</em> [arXiv link to follow]. Its animation follows the simplest
 Feynman integral with a Stokes phenomenon, the one-loop bubble, along a
 closed path around its threshold, in the Borel plane and in terms of the
 Lefschetz thimbles at once, as in Figure 2 of the paper. The page ends
-with the monodromy matrix of this path.</p>
+with the monodromy matrix of this path and the monodromy matrices of all
+singular surfaces of the bubble.</p>
 <hr />
 <h2 id="the-bubble-integral">The bubble integral</h2>
 <p>The one-loop bubble, with external momentum <span
@@ -76,7 +77,7 @@ I_{\nu_1\nu_2} = \frac{\Gamma(\lambda)}{\Gamma\big(2\lambda - \nu_1 -
 \nu_2\big)} \int_0^\infty\!\!\int_0^\infty
 \frac{\mathrm{d}\alpha_1\,\alpha_1^{\nu_1-1}}{\Gamma(\nu_1)}\,\frac{\mathrm{d}\alpha_2\,\alpha_2^{\nu_2-1}}{\Gamma(\nu_2)}\;
 G^{-\lambda} ,
-\qquad
+\]</span> <span class="math display">\[
 G = \alpha_1 + \alpha_2 + m_1^2\alpha_1^2 + m_2^2\alpha_2^2 + \big(m_1^2
 + m_2^2 - s\big)\,\alpha_1\alpha_2 ,
 \]</span> with <span class="math inline">\(\lambda = D/2\)</span>. The
@@ -314,5 +315,103 @@ M_\Lambda^2 - 1 = \begin{pmatrix} 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0
 0 &amp; 0 \\ K_{1,12} &amp; K_{2,12} &amp; -2 \end{pmatrix} +
 O(\epsilon^2).
 \]</span></p>
+<h2 id="all-singular-surfaces-of-the-bubble">All singular surfaces of
+the bubble</h2>
+<p>The same analysis applies to every singular surface of the bubble.
+Its letters are the two masses, <span
+class="math inline">\(m_1^2\)</span> and <span
+class="math inline">\(m_2^2\)</span>, the invariant <span
+class="math inline">\(s\)</span>, and <span
+class="math inline">\(\Lambda\)</span>, whose zero set in the <span
+class="math inline">\(s\)</span> plane consists of the threshold and the
+pseudo-threshold <span class="math inline">\(s = (m_1 - m_2)^2\)</span>.
+For each surface <span class="math inline">\(X\)</span>, we track the
+thimbles along a closed path <span
+class="math inline">\(\gamma_X\)</span> with the start of the animation,
+<span class="math inline">\(s_0 = (m_1+m_2)^2 + 1\)</span>, at the
+masses above. The path runs straight to the surface, through the
+waypoint <span class="math inline">\(s = 3.5 + 1.5\mathrm{i}\)</span>
+for the surfaces at small <span class="math inline">\(s\)</span>,
+encircles it once counterclockwise on a small circle, and returns the
+same way. At every crossing of a half-line by a singularity <span
+class="math inline">\(\log V_{12} + 2\pi\mathrm{i}n\)</span>, the
+continued contour of the old thimble becomes <span
+class="math inline">\(\mathcal{J}_j + \mu\,q^n
+K^{(n)}_{j,12}\,\mathcal{J}_{12}\)</span>, by the update of the
+intersection numbers in Eq. (3), and we compute each Stokes constant
+from the exact jump of the endpoint thimble. At the end of the path,
+each thimble returns with the factor <span
+class="math inline">\(q^{w_j}\)</span>, times the sign of the
+orientation of <span
+class="math inline">\(\mathcal{J}_{12}\)</span>.</p>
+<p>The masses enter only the tadpoles. Around <span
+class="math inline">\(m_j^2 = 0\)</span>, the critical value <span
+class="math inline">\(V_j = -1/(4m_j^2)\)</span> winds once clockwise,
+no singularity crosses a half-line, and the bubble returns to itself:
+<span class="math display">\[
+M_{m_1^2} = \begin{pmatrix} q^{-1} &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0
+\\ 0 &amp; 0 &amp; 1 \end{pmatrix}, \qquad
+M_{m_2^2} = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; q^{-1} &amp; 0
+\\ 0 &amp; 0 &amp; 1 \end{pmatrix}.
+\]</span> The discontinuity <span
+class="math inline">\(\mathrm{Disc}_{m_j^2} I_{\nu_1\nu_2} = (q^{-1} -
+1)\,\kappa_j \int_{\mathcal{J}_j} \mathrm{d}I_{\nu_1\nu_2}\)</span> thus
+localises onto the tadpole.</p>
+<p>The threshold gives the matrix derived above, with two Stokes jumps,
+both downward on the sheet <span class="math inline">\(n = 1\)</span>,
+<span class="math inline">\(K^{(1)}_{2,12} = -1\)</span> and <span
+class="math inline">\(K^{(1)}_{1,12} = +1\)</span>: <span
+class="math display">\[
+M_\Lambda = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 1
+&amp; -1 &amp; -q^{-1} \end{pmatrix}.
+\]</span></p>
+<p>Around the pseudo-threshold, <span
+class="math inline">\(V_{12}\)</span> again has a simple pole and winds
+once clockwise, and <span
+class="math inline">\(\mathcal{J}_{12}\)</span> again returns as <span
+class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>. The longer path
+crosses four half-lines. In order, <span
+class="math inline">\(\mathcal{J}_2\)</span> jumps downward with <span
+class="math inline">\(K^{(1)}_{2,12} = -1\)</span>, then downward with
+<span class="math inline">\(K^{(2)}_{2,12} = +1\)</span>, <span
+class="math inline">\(\mathcal{J}_1\)</span> jumps downward with <span
+class="math inline">\(K^{(2)}_{1,12} = +1\)</span>, and <span
+class="math inline">\(\mathcal{J}_2\)</span> jumps upward with <span
+class="math inline">\(K^{(2)}_{2,12} = +1\)</span>. The last two jumps
+of <span class="math inline">\(\mathcal{J}_2\)</span> cancel, and <span
+class="math display">\[
+M_{\Lambda}^{\mathrm{pseudo}} = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0
+&amp; 1 &amp; 0 \\ q &amp; -1 &amp; -q^{-1} \end{pmatrix}.
+\]</span></p>
+<p>Around <span class="math inline">\(s = 0\)</span>, <span
+class="math inline">\(V_{12} = s/\Lambda\)</span> vanishes, so <span
+class="math inline">\(\log V_{12}\)</span> runs off to the left and
+winds once counterclockwise, while the tadpoles stay fixed. The path
+crosses the half-line of <span class="math inline">\(x_2\)</span> twice,
+downward on the sheet <span class="math inline">\(n = 1\)</span> and
+upward on the sheet <span class="math inline">\(n = 0\)</span>, both
+with <span class="math inline">\(K_{2,12} = -1\)</span>, and <span
+class="math inline">\(\mathcal{J}_{12}\)</span> returns as <span
+class="math inline">\(q\,\mathcal{J}_{12}\)</span>: <span
+class="math display">\[
+M_s = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp;
+q(q - 1) &amp; q \end{pmatrix}, \qquad
+\mathrm{Disc}_s I_{\nu_1\nu_2} = (q - 1)\big(q\,\kappa_2 +
+\kappa_{12}\big) \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} .
+\]</span> The two jumps lie on different sheets, so they do not cancel.
+The discontinuity in <span class="math inline">\(s\)</span> localises
+onto the bubble and carries no tadpole of its own.</p>
+<p>For every surface, <span class="math inline">\(M_X - 1\)</span> has
+rank one, with image <span class="math inline">\(\mathcal{J}_j\)</span>
+for the masses and <span class="math inline">\(\mathcal{J}_{12}\)</span>
+for <span class="math inline">\(s\)</span> and <span
+class="math inline">\(\Lambda\)</span>. As a control, loops around <span
+class="math inline">\(s = \pm(m_1^2 - m_2^2)\)</span>, where <span
+class="math inline">\(V_{12}\)</span> equals a tadpole value but the
+integral stays regular, cross the half-lines four times with cancelling
+jumps and give <span class="math inline">\(M = 1\)</span>. The matrices
+for the pseudo-threshold and for <span class="math inline">\(s =
+0\)</span> depend on the route from the base point, but only up to
+conjugation.</p>
 </body>
 </html>

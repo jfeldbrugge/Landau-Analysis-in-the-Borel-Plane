@@ -16,7 +16,7 @@ include-before:
     ```
 ---
 
-This page accompanies the paper *Landau Analysis in the Borel Plane* [arXiv link to follow]. Its animation follows the simplest Feynman integral with a Stokes phenomenon, the one-loop bubble, along a closed path around its threshold, in the Borel plane and in terms of the Lefschetz thimbles at once, as in Figure 2 of the paper. The page ends with the monodromy matrix of this path.
+This page accompanies the paper *Landau Analysis in the Borel Plane* [arXiv link to follow]. Its animation follows the simplest Feynman integral with a Stokes phenomenon, the one-loop bubble, along a closed path around its threshold, in the Borel plane and in terms of the Lefschetz thimbles at once, as in Figure 2 of the paper. The page ends with the monodromy matrix of this path and the monodromy matrices of all singular surfaces of the bubble.
 
 ---
 
@@ -33,7 +33,8 @@ $$
 with $D = 4 - 2\epsilon$. In the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a two-dimensional integral over the Feynman parameters $\alpha_1$ and $\alpha_2$ of the two propagators,
 $$
 I_{\nu_1\nu_2} = \frac{\Gamma(\lambda)}{\Gamma\big(2\lambda - \nu_1 - \nu_2\big)} \int_0^\infty\!\!\int_0^\infty \frac{\mathrm{d}\alpha_1\,\alpha_1^{\nu_1-1}}{\Gamma(\nu_1)}\,\frac{\mathrm{d}\alpha_2\,\alpha_2^{\nu_2-1}}{\Gamma(\nu_2)}\; G^{-\lambda} ,
-\qquad
+$$
+$$
 G = \alpha_1 + \alpha_2 + m_1^2\alpha_1^2 + m_2^2\alpha_2^2 + \big(m_1^2 + m_2^2 - s\big)\,\alpha_1\alpha_2 ,
 $$
 with $\lambda = D/2$. The first two terms of $G$ form the Symanzik polynomial $\mathcal{U}$, the rest $\mathcal{F}$. The exponent $-\lambda \log G$ has one critical point in the interior of the quadrant, the bubble $x_{12}$, and one on each edge, the tadpoles $x_1$ on $\alpha_2 = 0$ and $x_2$ on $\alpha_1 = 0$. Their critical values are
@@ -106,3 +107,33 @@ $$
 $$
 = 2\pi\mathrm{i}\,\epsilon \begin{pmatrix} 0 & 0 & 0 \\ 0 & 0 & 0 \\ K_{1,12} & K_{2,12} & -2 \end{pmatrix} + O(\epsilon^2).
 $$
+
+## All singular surfaces of the bubble
+
+The same analysis applies to every singular surface of the bubble. Its letters are the two masses, $m_1^2$ and $m_2^2$, the invariant $s$, and $\Lambda$, whose zero set in the $s$ plane consists of the threshold and the pseudo-threshold $s = (m_1 - m_2)^2$. For each surface $X$, we track the thimbles along a closed path $\gamma_X$ with the start of the animation, $s_0 = (m_1+m_2)^2 + 1$, at the masses above. The path runs straight to the surface, through the waypoint $s = 3.5 + 1.5\mathrm{i}$ for the surfaces at small $s$, encircles it once counterclockwise on a small circle, and returns the same way. At every crossing of a half-line by a singularity $\log V_{12} + 2\pi\mathrm{i}n$, the continued contour of the old thimble becomes $\mathcal{J}_j + \mu\,q^n K^{(n)}_{j,12}\,\mathcal{J}_{12}$, by the update of the intersection numbers in Eq. (3), and we compute each Stokes constant from the exact jump of the endpoint thimble. At the end of the path, each thimble returns with the factor $q^{w_j}$, times the sign of the orientation of $\mathcal{J}_{12}$.
+
+The masses enter only the tadpoles. Around $m_j^2 = 0$, the critical value $V_j = -1/(4m_j^2)$ winds once clockwise, no singularity crosses a half-line, and the bubble returns to itself:
+$$
+M_{m_1^2} = \begin{pmatrix} q^{-1} & 0 & 0 \\ 0 & 1 & 0 \\ 0 & 0 & 1 \end{pmatrix}, \qquad
+M_{m_2^2} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & q^{-1} & 0 \\ 0 & 0 & 1 \end{pmatrix}.
+$$
+The discontinuity $\mathrm{Disc}_{m_j^2} I_{\nu_1\nu_2} = (q^{-1} - 1)\,\kappa_j \int_{\mathcal{J}_j} \mathrm{d}I_{\nu_1\nu_2}$ thus localises onto the tadpole.
+
+The threshold gives the matrix derived above, with two Stokes jumps, both downward on the sheet $n = 1$, $K^{(1)}_{2,12} = -1$ and $K^{(1)}_{1,12} = +1$:
+$$
+M_\Lambda = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 1 & -1 & -q^{-1} \end{pmatrix}.
+$$
+
+Around the pseudo-threshold, $V_{12}$ again has a simple pole and winds once clockwise, and $\mathcal{J}_{12}$ again returns as $-q^{-1}\mathcal{J}_{12}$. The longer path crosses four half-lines. In order, $\mathcal{J}_2$ jumps downward with $K^{(1)}_{2,12} = -1$, then downward with $K^{(2)}_{2,12} = +1$, $\mathcal{J}_1$ jumps downward with $K^{(2)}_{1,12} = +1$, and $\mathcal{J}_2$ jumps upward with $K^{(2)}_{2,12} = +1$. The last two jumps of $\mathcal{J}_2$ cancel, and
+$$
+M_{\Lambda}^{\mathrm{pseudo}} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ q & -1 & -q^{-1} \end{pmatrix}.
+$$
+
+Around $s = 0$, $V_{12} = s/\Lambda$ vanishes, so $\log V_{12}$ runs off to the left and winds once counterclockwise, while the tadpoles stay fixed. The path crosses the half-line of $x_2$ twice, downward on the sheet $n = 1$ and upward on the sheet $n = 0$, both with $K_{2,12} = -1$, and $\mathcal{J}_{12}$ returns as $q\,\mathcal{J}_{12}$:
+$$
+M_s = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & q(q - 1) & q \end{pmatrix}, \qquad
+\mathrm{Disc}_s I_{\nu_1\nu_2} = (q - 1)\big(q\,\kappa_2 + \kappa_{12}\big) \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} .
+$$
+The two jumps lie on different sheets, so they do not cancel. The discontinuity in $s$ localises onto the bubble and carries no tadpole of its own.
+
+For every surface, $M_X - 1$ has rank one, with image $\mathcal{J}_j$ for the masses and $\mathcal{J}_{12}$ for $s$ and $\Lambda$. As a control, loops around $s = \pm(m_1^2 - m_2^2)$, where $V_{12}$ equals a tadpole value but the integral stays regular, cross the half-lines four times with cancelling jumps and give $M = 1$. The matrices for the pseudo-threshold and for $s = 0$ depend on the route from the base point, but only up to conjugation.
