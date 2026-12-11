@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.10.2" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Job Feldbrugge, Luke Lippstreu and Andrew J. McLeod" />
+  <title>Additional Video Material - Landau Analysis in the Borel Plane</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="figures/icon.png" type="image/x-icon">
+  <script defer=""
+  src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js"
+  type="text/javascript"></script>
+</head>
+<body>
+<div class="topnav">
+  <a href="https://jfeldbrugge.github.io/">Home</a>
+  <a href="https://jfeldbrugge.github.io/Projects-and-Codes/">Projects and Code</a>
+</div>
+<header id="title-block-header">
+<h1 class="title">Additional Video Material - <em>Landau Analysis in the
+Borel Plane</em></h1>
+<p class="author">Job Feldbrugge, Luke Lippstreu and Andrew J.
+McLeod</p>
+</header>
+<p>This page accompanies the paper <em>Landau Analysis in the Borel
+Plane</em> [arXiv link to follow]. Its animation follows the Borel plane
+of the bubble integral along a closed path around its threshold, the
+motion behind Figure 2 of the paper.</p>
+<hr />
+<h2 id="the-bubble-around-its-threshold">The bubble around its
+threshold</h2>
+<p><strong>Description:</strong> The Lee–Pomeransky representation of
+the one-loop bubble with masses <span class="math inline">\(m_1\)</span>
+and <span class="math inline">\(m_2\)</span> has three critical points:
+the tadpoles <span class="math inline">\(x_1\)</span> and <span
+class="math inline">\(x_2\)</span>, where one Feynman parameter
+vanishes, and the bubble <span class="math inline">\(x_{12}\)</span> in
+the interior. Their critical values <span class="math inline">\(V_1 =
+-1/(4m_1^2)\)</span>, <span class="math inline">\(V_2 =
+-1/(4m_2^2)\)</span> and <span class="math inline">\(V_{12} =
+s/\Lambda\)</span>, with the Källén function <span
+class="math inline">\(\Lambda = \big(s - (m_1+m_2)^2\big)\big(s -
+(m_1-m_2)^2\big)\)</span>, set the singularities <span
+class="math inline">\(\log V_k + 2\pi\mathrm{i}n\)</span> of the Borel
+transforms, one for every sheet <span class="math inline">\(n\)</span>.
+The left panel shows the closed path in the complex <span
+class="math inline">\(s\)</span> plane, around the threshold <span
+class="math inline">\(s = (m_1+m_2)^2\)</span>, where <span
+class="math inline">\(\Lambda = 0\)</span>. The right panel shows the
+Borel plane, where the critical values of the tadpoles stay fixed, each
+with its half-line (red), along which the Laplace integral runs. Since
+<span class="math inline">\(V_{12}\)</span> has a simple pole at the
+threshold, the column of singularities <span class="math inline">\(\log
+V_{12} + 2\pi\mathrm{i}n\)</span> (purple) moves down by <span
+class="math inline">\(2\pi\)</span>, and every singularity ends where
+its neighbour began (open circles). On the way, the copy <span
+class="math inline">\(\log V_{12} + 2\pi\mathrm{i}\)</span> (bold)
+crosses the half-lines of <span class="math inline">\(x_2\)</span> and
+<span class="math inline">\(x_1\)</span> (stars), to which it is Stokes
+adjacent (dashed edges). At each crossing, the thimble of the tadpole
+jumps, <span class="math inline">\(\mathcal{J}_j \to \mathcal{J}_j +
+q\,K_{j,12}\,\mathcal{J}_{12}\)</span>, with <span
+class="math inline">\(q = e^{2\pi\mathrm{i}\epsilon}\)</span>. The
+thimble <span class="math inline">\(\mathcal{J}_{12}\)</span> itself
+returns as <span class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>,
+since the winding of <span class="math inline">\(V_{12}\)</span>
+multiplies it by <span class="math inline">\(q^{-1}\)</span> and the
+Gaussian prefactor <span class="math inline">\((\det
+Y_{12})^{-1/2}\)</span> changes sign. The discontinuity across the
+threshold therefore localises onto <span
+class="math inline">\(\mathcal{J}_{12}\)</span>, the cut bubble. No
+third critical value lies between a tadpole and the bubble, so the
+Stokes constants stay fixed, and the path shows no higher-order Stokes
+phenomenon. The masses carry small opposite phases, <span
+class="math inline">\(m_1^2 = e^{0.18\mathrm{i}}\)</span> and <span
+class="math inline">\(m_2^2 = 2.25\,e^{-0.18\mathrm{i}}\)</span>, which
+separate the two half-lines.</p>
+<p><strong>Referenced in:</strong> Figure 2</p>
+<p><strong>Animation:</strong> <a
+href="figures/BubbleThreshold.mp4">BubbleThreshold.mp4</a></p>
+<figure>
+<video src="figures/BubbleThreshold.mp4" style="width:100.0%"
+controls=""><a href="figures/BubbleThreshold.mp4">The Borel plane of the
+bubble along a closed path around its threshold</a></video>
+<figcaption aria-hidden="true">The Borel plane of the bubble along a
+closed path around its threshold</figcaption>
+</figure>
+</body>
+</html>
