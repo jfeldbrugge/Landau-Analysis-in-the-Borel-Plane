@@ -55,9 +55,9 @@ singular surfaces of the bubble.</p>
 <hr />
 <h2 id="the-bubble-integral">The bubble integral</h2>
 <p>The one-loop bubble, with external momentum <span
-class="math inline">\(p\)</span>, <span class="math inline">\(p^2 =
-s\)</span>, and internal masses <span class="math inline">\(m_1\)</span>
-and <span class="math inline">\(m_2\)</span>,</p>
+class="math inline">\(p\)</span> and internal masses <span
+class="math inline">\(m_1\)</span> and <span
+class="math inline">\(m_2\)</span>,</p>
 <figure>
 <img src="figures/Bubble.svg" style="width:40.0%"
 alt="The one-loop bubble" />
@@ -67,8 +67,15 @@ alt="The one-loop bubble" />
 I_{\nu_1\nu_2} = \int \frac{\mathrm{d}^D k}{\mathrm{i}\pi^{D/2}}\,
 \frac{1}{\big(-k^2 + m_1^2\big)^{\nu_1}\big(-(k+p)^2 +
 m_2^2\big)^{\nu_2}} ,
-\]</span> with <span class="math inline">\(D = 4 - 2\epsilon\)</span>.
-In the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a
+\]</span> with <span class="math inline">\(D = 4 - 2\epsilon\)</span>
+and the mostly-minus metric, so that a propagator goes on shell at <span
+class="math inline">\(k^2 = m^2\)</span>. The invariant <span
+class="math inline">\(s = p^2\)</span> measures the squared
+centre-of-mass energy, positive for a timelike <span
+class="math inline">\(p\)</span>, and enters the Lee–Pomeransky
+polynomial <span class="math inline">\(G\)</span> below only through the
+coefficient of <span class="math inline">\(\alpha_1\alpha_2\)</span>. In
+the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a
 two-dimensional integral over the Feynman parameters <span
 class="math inline">\(\alpha_1\)</span> and <span
 class="math inline">\(\alpha_2\)</span> of the two propagators, <span
@@ -357,45 +364,66 @@ M_{m_2^2} = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; q^{-1} &amp; 0
 class="math inline">\(\mathrm{Disc}_{m_j^2} I_{\nu_1\nu_2} = (q^{-1} -
 1)\,\kappa_j \int_{\mathcal{J}_j} \mathrm{d}I_{\nu_1\nu_2}\)</span> thus
 localises onto the tadpole.</p>
-<p>The threshold gives the matrix derived above, with two Stokes jumps,
-both downward on the sheet <span class="math inline">\(n = 1\)</span>,
-<span class="math inline">\(K^{(1)}_{2,12} = -1\)</span> and <span
-class="math inline">\(K^{(1)}_{1,12} = +1\)</span>: <span
-class="math display">\[
-M_\Lambda = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 1
-&amp; -1 &amp; -q^{-1} \end{pmatrix}.
-\]</span></p>
+<p>The threshold gives the matrix derived above. Its two Stokes jumps
+both run downward on the sheet <span class="math inline">\(n =
+1\)</span>, first of <span class="math inline">\(\mathcal{J}_2\)</span>
+and then of <span class="math inline">\(\mathcal{J}_1\)</span>, and each
+contributes <span class="math inline">\(-q\,K^{(1)}_{j,12}\)</span> to
+the bottom row before the return factor <span
+class="math inline">\(-q^{-1}\)</span>: <span class="math display">\[
+M_\Lambda = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\
+K^{(1)}_{1,12} &amp; K^{(1)}_{2,12} &amp; -q^{-1} \end{pmatrix}
+= \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 1 &amp; -1
+&amp; -q^{-1} \end{pmatrix},
+\]</span> with <span class="math inline">\(K^{(1)}_{1,12} = +1\)</span>
+and <span class="math inline">\(K^{(1)}_{2,12} = -1\)</span>.</p>
 <p>Around the pseudo-threshold, <span
 class="math inline">\(V_{12}\)</span> again has a simple pole and winds
 once clockwise, and <span
 class="math inline">\(\mathcal{J}_{12}\)</span> again returns as <span
 class="math inline">\(-q^{-1}\mathcal{J}_{12}\)</span>. The longer path
 crosses four half-lines. In order, <span
-class="math inline">\(\mathcal{J}_2\)</span> jumps downward with <span
-class="math inline">\(K^{(1)}_{2,12} = -1\)</span>, then downward with
-<span class="math inline">\(K^{(2)}_{2,12} = +1\)</span>, <span
-class="math inline">\(\mathcal{J}_1\)</span> jumps downward with <span
-class="math inline">\(K^{(2)}_{1,12} = +1\)</span>, and <span
-class="math inline">\(\mathcal{J}_2\)</span> jumps upward with <span
-class="math inline">\(K^{(2)}_{2,12} = +1\)</span>. The last two jumps
-of <span class="math inline">\(\mathcal{J}_2\)</span> cancel, and <span
-class="math display">\[
+class="math inline">\(\mathcal{J}_2\)</span> jumps downward on the sheet
+<span class="math inline">\(n = 1\)</span> and then downward on the
+sheet <span class="math inline">\(n = 2\)</span>, <span
+class="math inline">\(\mathcal{J}_1\)</span> jumps downward on the sheet
+<span class="math inline">\(n = 2\)</span>, and <span
+class="math inline">\(\mathcal{J}_2\)</span> jumps upward on the sheet
+<span class="math inline">\(n = 2\)</span>. The bottom row thus collects
+<span class="math inline">\(-q\,K^{(1)}_{2,12} - q^2 K^{(2)}_{2,12} +
+q^2 K^{(2)}_{2,12}\)</span> for <span
+class="math inline">\(\mathcal{J}_2\)</span> and <span
+class="math inline">\(-q^2 K^{(2)}_{1,12}\)</span> for <span
+class="math inline">\(\mathcal{J}_1\)</span>. No higher-order Stokes
+phenomenon separates the two crossings on the sheet <span
+class="math inline">\(n = 2\)</span>, so their constants agree and
+cancel, and <span class="math display">\[
 M_{\Lambda}^{\mathrm{pseudo}} = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0
-&amp; 1 &amp; 0 \\ q &amp; -1 &amp; -q^{-1} \end{pmatrix}.
-\]</span></p>
+&amp; 1 &amp; 0 \\ q\,K^{(2)}_{1,12} &amp; K^{(1)}_{2,12} &amp; -q^{-1}
+\end{pmatrix}
+= \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ q &amp; -1
+&amp; -q^{-1} \end{pmatrix},
+\]</span> with <span class="math inline">\(K^{(1)}_{2,12} = -1\)</span>
+and <span class="math inline">\(K^{(2)}_{1,12} = K^{(2)}_{2,12} =
++1\)</span>.</p>
 <p>Around <span class="math inline">\(s = 0\)</span>, <span
 class="math inline">\(V_{12} = s/\Lambda\)</span> vanishes, so <span
 class="math inline">\(\log V_{12}\)</span> runs off to the left and
 winds once counterclockwise, while the tadpoles stay fixed. The path
 crosses the half-line of <span class="math inline">\(x_2\)</span> twice,
 downward on the sheet <span class="math inline">\(n = 1\)</span> and
-upward on the sheet <span class="math inline">\(n = 0\)</span>, both
-with <span class="math inline">\(K_{2,12} = -1\)</span>, and <span
+upward on the sheet <span class="math inline">\(n = 0\)</span>, which
+contributes <span class="math inline">\(-q\,K^{(1)}_{2,12} +
+K^{(0)}_{2,12}\)</span>, and <span
 class="math inline">\(\mathcal{J}_{12}\)</span> returns as <span
 class="math inline">\(q\,\mathcal{J}_{12}\)</span>: <span
 class="math display">\[
 M_s = \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp;
-q(q - 1) &amp; q \end{pmatrix}, \qquad
+q\big(K^{(0)}_{2,12} - q\,K^{(1)}_{2,12}\big) &amp; q \end{pmatrix}
+= \begin{pmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; q(q
+- 1) &amp; q \end{pmatrix},
+\]</span> with <span class="math inline">\(K^{(0)}_{2,12} =
+K^{(1)}_{2,12} = -1\)</span>. Hence <span class="math display">\[
 \mathrm{Disc}_s I_{\nu_1\nu_2} = (q - 1)\big(q\,\kappa_2 +
 \kappa_{12}\big) \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} .
 \]</span> The two jumps lie on different sheets, so they do not cancel.

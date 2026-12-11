@@ -22,7 +22,7 @@ This page accompanies the paper *Landau Analysis in the Borel Plane* [arXiv link
 
 ## The bubble integral
 
-The one-loop bubble, with external momentum $p$, $p^2 = s$, and internal masses $m_1$ and $m_2$,
+The one-loop bubble, with external momentum $p$ and internal masses $m_1$ and $m_2$,
 
 ![The one-loop bubble](figures/Bubble.svg){width=40%}
 
@@ -30,7 +30,7 @@ is the family of integrals
 $$
 I_{\nu_1\nu_2} = \int \frac{\mathrm{d}^D k}{\mathrm{i}\pi^{D/2}}\, \frac{1}{\big(-k^2 + m_1^2\big)^{\nu_1}\big(-(k+p)^2 + m_2^2\big)^{\nu_2}} ,
 $$
-with $D = 4 - 2\epsilon$. In the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a two-dimensional integral over the Feynman parameters $\alpha_1$ and $\alpha_2$ of the two propagators,
+with $D = 4 - 2\epsilon$ and the mostly-minus metric, so that a propagator goes on shell at $k^2 = m^2$. The invariant $s = p^2$ measures the squared centre-of-mass energy, positive for a timelike $p$, and enters the Lee–Pomeransky polynomial $G$ below only through the coefficient of $\alpha_1\alpha_2$. In the Lee–Pomeransky representation, Eq. (1) of the paper, it becomes a two-dimensional integral over the Feynman parameters $\alpha_1$ and $\alpha_2$ of the two propagators,
 $$
 I_{\nu_1\nu_2} = \frac{\Gamma(\lambda)}{\Gamma\big(2\lambda - \nu_1 - \nu_2\big)} \int_0^\infty\!\!\int_0^\infty \frac{\mathrm{d}\alpha_1\,\alpha_1^{\nu_1-1}}{\Gamma(\nu_1)}\,\frac{\mathrm{d}\alpha_2\,\alpha_2^{\nu_2-1}}{\Gamma(\nu_2)}\; G^{-\lambda} ,
 $$
@@ -119,19 +119,27 @@ M_{m_2^2} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & q^{-1} & 0 \\ 0 & 0 & 1 \end{pmatri
 $$
 The discontinuity $\mathrm{Disc}_{m_j^2} I_{\nu_1\nu_2} = (q^{-1} - 1)\,\kappa_j \int_{\mathcal{J}_j} \mathrm{d}I_{\nu_1\nu_2}$ thus localises onto the tadpole.
 
-The threshold gives the matrix derived above, with two Stokes jumps, both downward on the sheet $n = 1$, $K^{(1)}_{2,12} = -1$ and $K^{(1)}_{1,12} = +1$:
+The threshold gives the matrix derived above. Its two Stokes jumps both run downward on the sheet $n = 1$, first of $\mathcal{J}_2$ and then of $\mathcal{J}_1$, and each contributes $-q\,K^{(1)}_{j,12}$ to the bottom row before the return factor $-q^{-1}$:
 $$
-M_\Lambda = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 1 & -1 & -q^{-1} \end{pmatrix}.
+M_\Lambda = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ K^{(1)}_{1,12} & K^{(1)}_{2,12} & -q^{-1} \end{pmatrix}
+= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 1 & -1 & -q^{-1} \end{pmatrix},
 $$
+with $K^{(1)}_{1,12} = +1$ and $K^{(1)}_{2,12} = -1$.
 
-Around the pseudo-threshold, $V_{12}$ again has a simple pole and winds once clockwise, and $\mathcal{J}_{12}$ again returns as $-q^{-1}\mathcal{J}_{12}$. The longer path crosses four half-lines. In order, $\mathcal{J}_2$ jumps downward with $K^{(1)}_{2,12} = -1$, then downward with $K^{(2)}_{2,12} = +1$, $\mathcal{J}_1$ jumps downward with $K^{(2)}_{1,12} = +1$, and $\mathcal{J}_2$ jumps upward with $K^{(2)}_{2,12} = +1$. The last two jumps of $\mathcal{J}_2$ cancel, and
+Around the pseudo-threshold, $V_{12}$ again has a simple pole and winds once clockwise, and $\mathcal{J}_{12}$ again returns as $-q^{-1}\mathcal{J}_{12}$. The longer path crosses four half-lines. In order, $\mathcal{J}_2$ jumps downward on the sheet $n = 1$ and then downward on the sheet $n = 2$, $\mathcal{J}_1$ jumps downward on the sheet $n = 2$, and $\mathcal{J}_2$ jumps upward on the sheet $n = 2$. The bottom row thus collects $-q\,K^{(1)}_{2,12} - q^2 K^{(2)}_{2,12} + q^2 K^{(2)}_{2,12}$ for $\mathcal{J}_2$ and $-q^2 K^{(2)}_{1,12}$ for $\mathcal{J}_1$. No higher-order Stokes phenomenon separates the two crossings on the sheet $n = 2$, so their constants agree and cancel, and
 $$
-M_{\Lambda}^{\mathrm{pseudo}} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ q & -1 & -q^{-1} \end{pmatrix}.
+M_{\Lambda}^{\mathrm{pseudo}} = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ q\,K^{(2)}_{1,12} & K^{(1)}_{2,12} & -q^{-1} \end{pmatrix}
+= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ q & -1 & -q^{-1} \end{pmatrix},
 $$
+with $K^{(1)}_{2,12} = -1$ and $K^{(2)}_{1,12} = K^{(2)}_{2,12} = +1$.
 
-Around $s = 0$, $V_{12} = s/\Lambda$ vanishes, so $\log V_{12}$ runs off to the left and winds once counterclockwise, while the tadpoles stay fixed. The path crosses the half-line of $x_2$ twice, downward on the sheet $n = 1$ and upward on the sheet $n = 0$, both with $K_{2,12} = -1$, and $\mathcal{J}_{12}$ returns as $q\,\mathcal{J}_{12}$:
+Around $s = 0$, $V_{12} = s/\Lambda$ vanishes, so $\log V_{12}$ runs off to the left and winds once counterclockwise, while the tadpoles stay fixed. The path crosses the half-line of $x_2$ twice, downward on the sheet $n = 1$ and upward on the sheet $n = 0$, which contributes $-q\,K^{(1)}_{2,12} + K^{(0)}_{2,12}$, and $\mathcal{J}_{12}$ returns as $q\,\mathcal{J}_{12}$:
 $$
-M_s = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & q(q - 1) & q \end{pmatrix}, \qquad
+M_s = \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & q\big(K^{(0)}_{2,12} - q\,K^{(1)}_{2,12}\big) & q \end{pmatrix}
+= \begin{pmatrix} 1 & 0 & 0 \\ 0 & 1 & 0 \\ 0 & q(q - 1) & q \end{pmatrix},
+$$
+with $K^{(0)}_{2,12} = K^{(1)}_{2,12} = -1$. Hence
+$$
 \mathrm{Disc}_s I_{\nu_1\nu_2} = (q - 1)\big(q\,\kappa_2 + \kappa_{12}\big) \int_{\mathcal{J}_{12}} \mathrm{d}I_{\nu_1\nu_2} .
 $$
 The two jumps lie on different sheets, so they do not cancel. The discontinuity in $s$ localises onto the bubble and carries no tadpole of its own.
